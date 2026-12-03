@@ -1,0 +1,6 @@
+Akamai Edge DNS webhook for ExternalDNS
+Copyright 2026 external-dns-akamai-edgedns-webhook contributors.
+
+This implementation uses independently distributed open-source dependencies.
+Dependency source and version information is recorded in go.mod and go.sum.
+See DEVELOPMENT.md for the implementation record.
